@@ -1,0 +1,103 @@
+<!DOCTYPE html>
+<html lang="ja">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<title>仮説機関 | Kasetsu Kikan</title>
+<meta name="description" content="YouTubeチャンネル「仮説機関」と、動画を自分のTikTokアカウントに下書きとして送るツールの紹介です。">
+<style>
+  :root { --ink:#1f2328; --sub:#57606a; --line:#d8dee4; --bg:#f6f8fa; --accent:#0b5cad; }
+  * { box-sizing:border-box; }
+  body { margin:0; font-family:-apple-system,BlinkMacSystemFont,"Hiragino Sans","Hiragino Kaku Gothic ProN","Noto Sans JP","Segoe UI",sans-serif; color:var(--ink); background:#fff; line-height:1.8; }
+  a { color:var(--accent); }
+  header { border-bottom:1px solid var(--line); }
+  .wrap { max-width:760px; margin:0 auto; padding:0 20px; }
+  .bar { display:flex; flex-wrap:wrap; align-items:center; justify-content:space-between; gap:8px 20px; padding:14px 0; }
+  .brand { font-weight:700; font-size:1.15rem; color:var(--ink); text-decoration:none; }
+  nav a { margin-left:16px; font-size:.95rem; }
+  nav a:first-child { margin-left:0; }
+  .hero { background:var(--bg); border-bottom:1px solid var(--line); padding:44px 0 36px; }
+  .hero h1 { margin:0 0 8px; font-size:1.9rem; line-height:1.3; }
+  .hero p { margin:0; color:var(--sub); }
+  .legal { margin-top:20px; display:flex; flex-wrap:wrap; gap:10px; }
+  .legal a { display:inline-block; padding:8px 16px; border:1px solid var(--accent); border-radius:6px; text-decoration:none; font-weight:600; background:#fff; }
+  main section { padding:28px 0 8px; }
+  h2 { font-size:1.3rem; border-left:4px solid var(--accent); padding-left:10px; margin:0 0 12px; }
+  .en { color:var(--sub); font-size:.95rem; }
+  ol, ul { padding-left:1.4em; }
+  footer { margin-top:40px; border-top:1px solid var(--line); padding:20px 0 32px; color:var(--sub); font-size:.9rem; }
+  footer a { margin-right:14px; }
+</style>
+</head>
+<body>
+<header>
+  <div class="wrap bar">
+    <a class="brand" href="./">仮説機関 <span style="font-weight:400;color:var(--sub);font-size:.9rem">Kasetsu Kikan</span></a>
+    <nav>
+      <a href="privacy.html">プライバシーポリシー</a>
+      <a href="terms.html">利用規約</a>
+    </nav>
+  </div>
+</header>
+
+<div class="hero">
+  <div class="wrap">
+    <h1>仮説機関</h1>
+    <p>「もしもこんなことが起こったら？」をテーマにした動画チャンネルです。</p>
+    <p class="en">A video channel exploring “What would happen if…?” scenarios.</p>
+    <div class="legal">
+      <a href="privacy.html">プライバシーポリシー / Privacy Policy</a>
+      <a href="terms.html">利用規約 / Terms of Service</a>
+    </div>
+  </div>
+</div>
+
+<main class="wrap">
+  <section>
+    <h2>チャンネルについて</h2>
+    <p>YouTubeチャンネル「仮説機関」では、「もしも〜が起こったら？」という仮定を、わかる範囲の事実やデータをもとに考える動画を公開しています。毎日19:00にショート動画（60〜80秒）を、週に1本、6〜8分の長めの動画を公開しています。</p>
+    <p class="en">“Kasetsu Kikan” (meaning “Hypothesis Institute”) is a YouTube channel that explores hypothetical “what if” scenarios based on available facts and data. A short video (60–80 seconds) is published every day at 19:00 JST, and a longer video (6–8 minutes) once a week.</p>
+  </section>
+
+  <section>
+    <h2>TikTok 下書きアップロードツールについて</h2>
+    <p>「仮説機関 投稿ツール」は、運営者が自分で作った動画を、<strong>運営者本人の TikTok アカウント</strong>に<strong>下書きとして</strong>送るための、個人用のツールです。TikTok の Content Posting API（下書きアップロード）を使います。</p>
+    <ol>
+      <li>運営者が TikTok でログインし、このツールに下書きアップロードを許可します。</li>
+      <li>ツールが、完成した動画ファイルを運営者の TikTok アカウントに下書きとして送ります。</li>
+      <li>運営者が TikTok アプリで下書きを開き、内容を確認・編集してから、自分で投稿します。</li>
+    </ol>
+    <ul>
+      <li>ツールが自動で公開投稿することはありません。公開するかどうかは、毎回運営者が TikTok アプリで決めます。</li>
+      <li>運営者以外の人がこのツールにログインしたり、使ったりすることはありません。</li>
+      <li>TikTok から受け取るのは、アップロードに必要なアクセストークンとユーザーIDだけです。詳しくは<a href="privacy.html">プライバシーポリシー</a>をご覧ください。</li>
+    </ul>
+
+    <p class="en"><strong>About the TikTok draft upload tool.</strong> “Kasetsu Kikan Uploader” is a personal tool that sends videos created by the operator to <strong>the operator’s own TikTok account as drafts</strong>, using TikTok’s Content Posting API (upload as draft).</p>
+    <ol class="en">
+      <li>The operator logs in with TikTok and authorizes the tool to upload drafts.</li>
+      <li>The tool sends a finished video file to the operator’s TikTok account as a draft.</li>
+      <li>The operator opens the draft in the TikTok app, reviews and edits it, and publishes it manually.</li>
+    </ol>
+    <ul class="en">
+      <li>The tool never publishes anything automatically. The operator decides whether to publish each video in the TikTok app.</li>
+      <li>No one other than the operator logs in to or uses this tool.</li>
+      <li>The only data received from TikTok is the access token and user ID needed for uploading. See the <a href="privacy.html">Privacy Policy</a> for details.</li>
+    </ul>
+  </section>
+
+  <section>
+    <h2>お問い合わせ / Contact</h2>
+    <p>メール / Email: <a href="mailto:motoon2x@gmail.com">motoon2x@gmail.com</a></p>
+  </section>
+</main>
+
+<footer>
+  <div class="wrap">
+    <a href="privacy.html">プライバシーポリシー / Privacy Policy</a>
+    <a href="terms.html">利用規約 / Terms of Service</a>
+    <p>&copy; 2026 仮説機関 (Kasetsu Kikan)</p>
+  </div>
+</footer>
+</body>
+</html>
